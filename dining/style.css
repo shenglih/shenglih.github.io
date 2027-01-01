@@ -49,3 +49,7 @@ blockquote button:hover small{text-decoration:underline}
 .fresh{display:block;color:var(--wine);margin-top:7px;font:12px/1.5 system-ui,sans-serif}
 
 .photojump{display:block;color:var(--wine);font-size:16px;margin:0 0 18px}.restaurant .label{line-height:1.5}#table-pictures{scroll-margin-top:100px}
+.peak{display:inline-block;vertical-align:middle;color:var(--wine);font:14px/1.2 Arial,sans-serif;letter-spacing:.06em;white-space:nowrap}
+.rating{display:inline-flex;align-items:center;gap:.5em;margin-top:12px;color:var(--wine);font:14px/1.5 'Helvetica Neue',Arial,sans-serif}
+.rating:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:720px){.peak{font-size:12px}.controls:not(:has(#kind)){grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(135px,1.3fr)}}
