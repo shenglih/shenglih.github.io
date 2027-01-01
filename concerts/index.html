@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://shenglihu-journals.dottie-ragamuffin.chatgpt.site; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Concert Journal · Shengli Hu</title>
+<link rel="stylesheet" href="journal.css">
+<script defer src="archive.js"></script>
+<script defer src="journal.js"></script>
+</head>
+<body>
+<header id="top">
+<a href="/study/music/" class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27V13m5 14V7m5 20V4m5 23V9m5 18V2m5 25V11M1 30h29"/></svg> Shengli Hu <i>/ Music</i></a>
+<nav aria-label="Journal views"><a href="#journal">Journal</a><a href="#index">Performances</a><a href="#composers">Index</a><a href="#encores">Encores</a><a href="#photos">Photographs</a></nav>
+
+</header>
+<main>
+<section id="front">
+<div id="cover">
+<div class="intro"><div class="tag">Listening notes &nbsp; / &nbsp; <span id="period">2022–2026</span></div>
+<h1>Concert <i>Journal</i></h1>
+<p>From the choir seats at Davies to the parquet at Carnegie Hall, these are the programs I kept, the views from my seat and the encores I’m still trying to name.</p>
+<a class="under" href="#index">Browse the performances <span>↓</span></a>
+</div>
+<figure><button id="lead" aria-label="Open the featured performance"><img id="hero" src="https://shenglihu-journals.dottie-ragamuffin.chatgpt.site/media/concerts/images/2025-10-02-1.jpg" alt="Curtain call under the organ pipes at Walt Disney Concert Hall" fetchpriority="high"></button>
+<figcaption><span id="caption"></span><span class="arrows"><button data-step="-1" aria-label="Previous photograph">←</button><span id="slide"></span><button data-step="1" aria-label="Next photograph">→</button></span></figcaption></figure>
+</div>
+<div id="chapters"></div>
+</section>
+<section id="book">
+<div class="line"><div><div id="kicker" class="tag"></div><h2 id="heading"></h2></div><button id="order">Newest first ↓</button></div>
+<p id="description"></p>
+<div id="tabs" hidden></div>
+<div class="bar">
+<label class="query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="Search journal" placeholder="Search works, performers, encores…"></label>
+<select id="year" aria-label="Year"></select>
+<select id="place" aria-label="Location"></select>
+<select id="type" aria-label="Performance type"></select>
+<select id="status" aria-label="Record status"></select>
+</div>
+<div class="line feedback"><span id="counter" role="status"></span><button id="reset" hidden>Clear filters ×</button></div>
+<div id="results"></div>
+</section>
+<noscript>This journal uses JavaScript to display the archive.</noscript>
+</main>
+<footer><div><a href="/#journals">All journals</a><a href="compositions/">My Own Compositions ↗</a><a href="../study/trips/index.html">Wine Study Trips ↗</a><a href="../art/index.html">Art Journal ↗</a><a href="#top">Back to top ↑</a></div></footer>
+<link rel="stylesheet" href="compositions/section.css">
+<script defer src="compositions/section.js"></script>
+<dialog id="page" aria-label="Journal entry"></dialog>
+<dialog id="light" aria-label="Photograph"></dialog>
+<div id="notice" role="status"></div>
+</body></html>

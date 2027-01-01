@@ -1,0 +1,19 @@
+.atlas{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(15px,3vw,54px);border-block:1px solid #bfb9aa;padding:24px 0;margin:24px auto;max-width:1180px;width:96%;color:#263b36;font:16px/1.45 Georgia,serif;text-align:left}
+.atlas svg{width:100%;background:#c6dce0;display:block;margin-bottom:7px;overflow:hidden}
+.atlas .land{fill:#efe9da}
+.atlas .river,.atlas .frontier,.atlas .grid{stroke:#7caab5;fill:none;stroke-width:1.4}
+.atlas .frontier{stroke:#998d7e;stroke-dasharray:4 3}
+.atlas .grid{stroke:#354c45;opacity:.1;stroke-width:.7}
+.atlas svg text{font:14px Arial;fill:#254740}
+.atlas svg circle{fill:#822e42;stroke:white}
+.atlas svg a text{fill:white;font-weight:bold}
+.atlas svg a:is(:hover,:focus,.here) circle{fill:#126553}
+.atlas .places{min-width:0;max-height:clamp(240px,30vw,390px);overflow:auto;padding-right:8px}
+.atlas .places b{display:block;font:normal 24px Georgia;margin-bottom:12px}
+.atlas small{font:13px/1.5 Arial;color:#586661;letter-spacing:0;text-transform:none}
+.atlas details{background:none;border:0;border-top:1px solid #d7d0bf;margin:0;padding:0}
+.atlas summary{display:list-item;font:18px Georgia;cursor:pointer;padding:11px 0;color:#802738;list-style:inside disclosure-closed}
+.atlas details[open] summary{list-style:inside disclosure-open;color:#146250}
+.atlas details a{display:block;font:16px/1.45 Georgia;padding:6px 0 8px 18px;color:#243731}
+@media(max-width:740px){.atlas{grid-template-columns:1fr}.atlas .places{max-height:305px}}
+.atlas svg>circle{fill:#822e42}

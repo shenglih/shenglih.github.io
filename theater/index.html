@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://shenglihu-journals.dottie-ragamuffin.chatgpt.site; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Theater Journal · Shengli Hu</title>
+<link rel="stylesheet" href="journal.css">
+<script defer src="archive.js"></script>
+<script defer src="journal.js"></script>
+</head>
+<body>
+<header id="top">
+<a class="brand" href="/#journals"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 4h28v24H2zM16 4Q15 16 2 18m28 0Q17 16 16 4M2 18q6 2 7 10m14 0q1-8 7-10M8 4Q8 10 2 13m28 0q-6-3-6-9M13 24h6"/></svg>Shengli Hu <i>/ Theater</i></a>
+<nav aria-label="Theater">
+<a href="#journal">Journal</a>
+<a href="#musicals">Musicals</a>
+<a href="#plays">Plays</a>
+<a href="#visits">Performances</a>
+<a href="#returns">Return Visits</a>
+<a href="plays/">My Own Plays</a>
+
+</nav>
+
+</header>
+<main>
+<section id="front">
+<div class="intro"><div class="label">From my seat <span> ⁕ </span> <span id="period">2019–2026</span></div>
+<h1>Theater <i>Journal</i></h1>
+<p>From the can-can seats at <em>Moulin Rouge!</em> to a table onstage at <em>Guys and Dolls</em> in London. The shows I saw, the Playbills I kept, and the ones I went back for.</p>
+<div class="jump"><a class="under" href="#musicals">Ranked musicals &nbsp; →</a><a class="under" href="#plays">Ranked plays &nbsp; →</a></div></div>
+<figure><button id="lead"><img id="hero" fetchpriority="high" alt=""></button>
+<figcaption><span id="caption"></span><span class="arrows"><button data-step="-1" aria-label="Previous featured photo">←</button><span id="slide"></span><button data-step="1" aria-label="Next featured photo">→</button></span></figcaption></figure>
+</section>
+<div id="stats"></div>
+<section id="book">
+<div class="line"><div><div class="label" id="section"></div><h2 id="heading"></h2></div><button id="order">Newest first ↓</button></div>
+<p id="description"></p>
+<div id="shortcuts">
+<button data-go="off">Beyond Broadway</button>
+<button data-go="ranked" id="toRank">My rankings</button>
+<button data-go="musicals" id="toMusicals">All musicals</button>
+<button data-go="plays" id="toPlays">All plays</button>
+<button data-go="ntl" id="toNTL">National Theatre Live</button>
+<button data-go="visits" id="toDates">By date</button>
+</div>
+<div class="bar">
+<label class="query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="Search the journal" placeholder="Search titles, theaters, notes…"></label>
+<select id="kind" aria-label="Show type"></select>
+<select id="circuit" aria-label="Circuit"></select>
+<select id="city" aria-label="City"></select>
+<select id="year" aria-label="Year"></select>
+</div>
+<div class="line sub"><span id="count" role="status"></span><button id="clear">Clear filters ×</button></div>
+<div id="results"></div>
+</section>
+<section id="mine" aria-labelledby="myheading">
+<h2 id="myheading"><a href="plays/">My Own <i>Plays</i> ↗</a></h2>
+<a class="work" href="plays/#bellargus"><span>01</span><em>BELLARGUS</em> <small>2024 · Unpublished play</small></a>
+<a class="work" href="plays/#light-and-stone"><span>02</span><em>Light and Stone</em> <small>Musical · Ongoing project</small></a>
+</section>
+<footer>
+<details><summary>About this journal</summary>
+<p>Each dated entry counts as one visit, including previews and partial visits. Musicals and plays have independent rankings. Equal scores follow my preferred order. Filters keep each production’s original rank. Repeat visits share one score. The Hudson Theatre and Winter Garden productions of Death of a Salesman have separate records. I’ve marked programs without an exact performance date as “Year only.” Repeated copies alone don’t establish a return.</p>
+<p>Dates refer to local curtain dates. Some photos show a collection assembled later. The archive can have gaps.</p>
+<p>I group National Theatre Live screenings with West End plays in my rankings. Only in-person performances count toward visits and return visits. London venues outside the West End district, including the Bridge and Barbican, are grouped under Off West End for browsing. Concert stagings have their own category. Opera is outside this collection.</p>
+
+</details>
+<div class="tools"><a href="plays/">My Own Plays ↗</a><a href="#top">Back to top ↑</a></div>
+
+</footer>
+</main>
+<dialog id="detail" aria-labelledby="name"></dialog>
+
+<dialog id="viewer" aria-label="Full photograph"><button class="close" aria-label="Close photo">×</button><img alt=""></dialog>
+<noscript>Enable JavaScript to open this journal.</noscript>
+</body>
+</html>

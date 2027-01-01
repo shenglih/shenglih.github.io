@@ -1,427 +1,187 @@
----
-layout: research
-title: Shengli Hu, Research
----
-<style>
-.collapsible {
-  background-color: black;
-  color: grey;
-  cursor: pointer;
-  padding: none;
-  width: 60%;
-  border: none;
-  text-align: left;
-  outline: none;
-  font-size: 13px;
-}
-
-.active, .collapsible:hover {
-  background-color: black;
-}
-	
-.collapsible:after {
-  content: '\002B';
-  color: white;
-  font-weight: bold;
-  float: right;
-  margin-left: 5px;
-}
-
-.active:after {
-  content: "\2212";
-}
-	
-.content {
-  padding: 0 0px;
-  display: none;
-  overflow: hidden;
-  transition: max-height 0.2s ease-out;
-  background-color: black;
-}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf9f3">
+  <title>Research · Shengli Hu</title>
+  <link rel="icon" href="/assets/personal/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/personal/site.css">
+  <script defer src="/assets/personal/site.js"></script>
+</head>
+<body class="personal">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="bound">
+      <a class="signature" href="/" aria-label="Shengli Hu home"><img src="/assets/personal/monogram.svg" width="70" height="45" alt=""></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" hidden>Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+      <nav id="site-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/research/">Research</a>
+        <details class="drop">
+          <summary>Study <svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></summary>
+          <div class="flyout">
+            <a href="/study/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10l1.5 8a6.6 6.6 0 0 1-13 0L7 2Zm-1 6c4 3 8-2 12 0m-6 8v6m-5 0h10"/></svg>Wine Study</a>
+            <a href="/book/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 2 4v15c3 0 7 0 10 2 3-2 7-2 10-2V4c-3 0-7 0-10 2Zm0 0v15"/></svg>Book</a>
+            <a href="/study/music/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-3v13M9 9l12-3M9 18a3.5 2.8-20 1 1-7 2 3.5 2.8-20 1 1 7-2Zm12-3a3.5 2.8-20 1 1-7 2 3.5 2.8-20 1 1 7-2Z"/></svg>Music</a>
+            <a href="/study/art/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zM2 17l6-6 5 5 3-3 6 5M17 9a1.6 1.6 0 1 1-3.2 0A1.6 1.6 0 0 1 17 9Z"/></svg>Art</a>
+            <a href="/theater/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20v18H2zM12 3Q11 12 2 14m20 0Q13 12 12 3M2 14q4 1 5 7m10 0q1-6 5-7M7 3q0 5-5 7m20 0q-5-2-5-7"/></svg>Theater</a>
+          </div>
+        </details>
+        <a href="/cats/">Cats</a>
+      </nav>
+      <a class="contact" href="mailto:shenglihu1224@gmail.com" aria-label="Email Shengli Hu" title="Email Shengli Hu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+      </a>
+    </div>
+  </header>
+  <main id="content">
+    <div class="research">
+  <style>
+.research .heading,.research .sources{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px 22px}
+.research .heading{justify-content:space-between}
+.research a,.research summary{color:var(--wine);text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+.research a:hover,.research summary:hover{color:var(--ink)}
+.research h2{font-size:clamp(30px,3vw,41px);margin:1.5em 0 .55em}
+.research h3{font-size:clamp(23px,2.1vw,30px);line-height:1.17;max-width:58ch}
+.research .entry{display:grid;grid-template-columns:4.5rem minmax(0,1fr);border-top:1px solid var(--line);padding:24px 0;gap:8px 18px}
+.research time{font:italic 22px/1.35 var(--serif);color:var(--wine)}
+.research .entry p,.research details div{margin-top:8px;color:var(--muted);max-width:78ch}
+.research .sources{margin-top:10px;font-size:15px;gap:6px 18px}
+.research summary{width:fit-content;font-size:15px;margin-top:10px}
+.research summary:after{content:"+"}
+.research details[open]>summary:after{content:"−"}
+.research .credits{display:grid;grid-template-columns:4.5rem 1fr;gap:12px 18px;border-top:1px solid var(--line);padding:22px 0 0}
+.research .credits p+p{margin-top:8px}
+.research .credits .report{display:block;margin-top:3px;color:var(--muted);font-size:15px}
+@media(max-width:580px){.research .entry,.research .credits{grid-template-columns:1fr}.research .credits time:not(:first-child){margin-top:12px}}
 </style>
-<div class="blurb">
+<header class="heading">
+  <h1>Research</h1>
+  <a href="https://scholar.google.com/citations?user=nmHi5_sAAAAJ&amp;hl=en">Shengli Hu on Google Scholar ↗</a>
+</header>
+<section id="models">
+  <h2 id="openai">Model contributions</h2>
+  <p>I contributed to various frontier models at OpenAI including the following:</p>
+  <div class="credits">
+    <time>2026</time>
+    <div>
+      <p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a> · Audio Perception · <a href="https://deploymentsafety.openai.com/gpt-6-3-astra">System card</a></p>
+      <p><a href="https://openai.com/index/gpt-6-astra/">GPT-6 Astra</a> · <a href="https://deploymentsafety.openai.com/gpt-6-astra">System card</a></p>
+    </div>
+    <time>2025</time>
+    <div>
+      <p><a href="https://openai.com/index/introducing-o3-and-o4-mini/">OpenAI o3 and o4-mini</a> · <a href="https://openai.com/index/o3-o4-mini-system-card/">System card</a> · <a href="https://openai.com/index/thinking-with-images/">Thinking with images</a></p>
+      <p><a href="https://openai.com/index/gpt-4-1/">GPT-4.1</a> · Research contributor</p>
+    </div>
+    <time>2024</time>
+    <p>OpenAI o1 · Reasoning research contributor · <a href="https://openai.com/openai-o1-contributions/">Contributions</a> · <a href="https://openai.com/index/openai-o1-system-card/">System card</a></p>
+    <time>2023</time>
+    <div>
+      <p><a href="https://openai.com/contributions/gpt-4v/">GPT-4V</a> · Evaluation · <a href="https://openai.com/index/gpt-4v-system-card/">System card</a></p>
+      <p><a href="https://openai.com/index/dall-e-3/">DALL·E 3</a> · Primary safety contributor · <a href="https://openai.com/index/dall-e-3-system-card/">System card</a> · <a href="https://cdn.openai.com/papers/dall-e-3.pdf">Research paper</a></p>
+      <p>GPT-4 · Vision Safety Evaluations lead · <a href="https://openai.com/contributions/gpt-4/">Contributions</a> · <a href="https://cdn.openai.com/papers/gpt-4-system-card.pdf">System card</a></p>
+    </div>
+  </div>
+</section>
+<section id="publications">
+  <h2>Publications</h2>
+  <article class="entry">
+    <time>2022</time>
+    <div>
+      <h3>A Diverse and Interpretable Benchmark for Viti- and Vini-cultural Visual Understanding</h3>
+      <p>Shengli Hu · AAAI Workshop on AI for Agriculture and Food Systems</p>
+      <div class="sources"><a href="https://openreview.net/pdf?id=oOCxwQHMm2q">Paper (PDF)</a> <a href="https://aiafs-aaai2022.github.io/papers/">Workshop</a> <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=nmHi5_sAAAAJ&amp;citation_for_view=nmHi5_sAAAAJ:eQOLeE2rZwMC">Scholar</a></div>
+      <details><summary>Abstract</summary><div>We present four new datasets for viticultural and vinicultural visual understanding: iVineyard, iCellar, iGrapevine, and VinePathology. We designed, gathered data for, cleaned, and provided numerical and natural language annotations for these datasets in collaboration with domain experts with the aim of (1) accelerating AI adoption in the realms of viticulture and oenology; (2) improving data efficiency and interpretability with data collection, task formulation, and annotation processes informed by domain expertise; (3) benchmarking the performance of representation learning algorithms on a suite of challenging downstream viti- and vini-cultural tasks that go beyond standard species classification. We provide analyses of qualitative and quantitative results of downstream tasks including fine-grained visual categorization, fine-grained image retrieval, image geo-localization, and object discovery, thus shedding light on the strengths and weaknesses of feature representations across a diverse set of tasks that are of scientific importance to viticulturists and oenologists.</div></details>
+    </div>
+  </article>
+  <article class="entry">
+    <time>2021</time>
+    <div>
+      <h3>Neural Networks and Nebbiolo: Artificial Intelligence for Wine</h3>
+      <p>Shengli Hu · Ciel d’Avril</p>
+      <div class="sources"><a href="/book/">Book</a> <a href="/book/contents.pdf">Contents (PDF)</a></div>
+      <details><summary>Abstract</summary><div>This book is a proof of concept for how artificial intelligence could, and should be applied to each and every aspect of the wine industry from vine to wine, to assist wine professionals in improving their professional skills, productivity, and efficiency, to change the wine industry for the better, and ultimately enrich wine consumers' experiences. We ask, answer, illustrate, and demonstrate the solutions to a diverse range of questions relevant to wine professionals and enthusiasts, including but not limited to: <ol> <li> How could AI be leveraged for <em>improving viticulture</em> such as vineyard management and natural disaster response?</li> <li> What are the essential components and techniques to enable <em>speech assistants</em> like Alexa or Google Home to <em>answer any wine-related questions</em>? </li> <li> How could AI automatically come up with reasonable <em>wine pairing</em> suggestions, whether it be with food, music, or art? </li> <li> How could AI help flying winemakers and globe-trotting wine professionals <em>optimize their lifelong wine experiences</em>?</li> <li> How could AI techniques tailor and optimize for each wine taster the best blind tasting strategies based on personal strengths and weaknesses? </li> <li> What factors could influence bidder behaviors at <em>wine auctions</em>, and which auction design elements play a role in auctioneers expected revenue from the auction? How could AI methods help design the optimal auction mechanism for the auctioneer?</li> <li> Are fine and rare wines worth considering of potential alternative assets relative to traditional assets for <em>investment</em>? How could AI improve wine collector's investment portfolio management strategies?</li> <li> Could AI assist vine-growers, viticulturists, and geneticists in accurate <em>identification of</em> thousands of <em>grape varieties</em> around the globe?</li> <li> What makes a great wine list? How to leverage AI to automatically <em>evaluate wine lists</em> objectively? How to automatically <em>generate wine lists</em> according to themes, preferences, moods, and occasions?</li> <li> What are some AI techniques that would enable us to automatically <em>generate wine maps</em> according to any artistic styles?</li> <li> How could we scientifically pinpoint the <em>causal effect of terroir</em> versus Vigneron on wine? What are some AI techniques that would enable us to know for sure if wine's quality is caused by winemaking practices, vintage variations, climats or lieux-dits, etc.?</li> <li> What makes a cocktail creative? How could we automatically <em>generate creative cocktail recipes</em> with AI?</li> </ol></div></details>
+    </div>
+  </article>
+  <article class="entry">
+    <time>2020</time>
+    <div>
+      <h3>Detecting Domain-Specific Credibility and Expertise in Text and Speech</h3>
+      <p>Shengli Hu · Interspeech</p>
+      <div class="sources"><a href="https://www.isca-archive.org/interspeech_2020/hu20i_interspeech.html">ISCA Archive</a> <a href="https://scholar.google.com/scholar?cluster=7911040318667357373&amp;hl=en">Scholar</a></div>
+      <details><summary>Abstract</summary><div>We investigate and explore the interplay of credibility and expertise level in text and speech. We collect a unique domain-specific multimodal dataset and analyze a set of acoustic-prosodic and linguistic features in both credible and less credible speech by professionals of varying expertise levels. Our analyses shed light on potential indicators of domain-specific perceived credibility and expertise, as well as the interplay in-between. Moreover, we build multimodal and multi-task deep learning models that outperform human performance by 6.2% in credibility and 3.8% in expertise level, building upon state-of-the-art self-supervised pre-trained language models. To our knowledge, this is the first multimodal multi-task study that analyzes and predicts domain-specific credibility and expertise level at the same time.</div></details>
+    </div>
+  </article>
+  <article class="entry">
+    <time>2020</time>
+    <div>
+      <h3>Multimodal Categorization of Crisis Events in Social Media</h3>
+      <p>Mahdi Abavisani, Liwei Wu, Shengli Hu, Joel Tetreault, and Alejandro Jaimes · CVPR</p>
+      <div class="sources"><a href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Abavisani_Multimodal_Categorization_of_Crisis_Events_in_Social_Media_CVPR_2020_paper.pdf">CVPR (PDF)</a> <a href="https://arxiv.org/abs/2004.04917">arXiv</a> <a href="https://scholar.google.com/scholar?cluster=1647720552486382276&amp;hl=en">Scholar</a></div>
+      <details><summary>Abstract</summary><div>Recent developments in image classification and natural language processing, coupled with the rapid growth in social media usage, have enabled fundamental advances in detecting breaking events around the world in real-time. Emergency response is one such area that stands to gain from these advances. By processing billions of texts and images a minute, events can be automatically detected to enable emergency response workers to better assess rapidly evolving situations and deploy resources accordingly. To date, most event detection techniques in this area have focused on image-only or text-only approaches, limiting detection performance and impacting the quality of information delivered to crisis response teams. In this paper, we present a new multimodal fusion method that leverages both images and texts as input. In particular, we introduce a cross-attention module that can filter uninformative and misleading components from weak modalities on a sample by sample basis. In addition, we employ a multimodal graph-based approach to stochastically transition between embeddings of different multimodal pairs during training to better regularize the learning process as well as dealing with limited training data by constructing new matched pairs from different samples. We show that our method outperforms the unimodal approaches and strong multimodal baselines by a large margin on three crisis-related tasks.</div></details>
+    </div>
+  </article>
+  <article class="entry">
+    <time>2019</time>
+    <div>
+      <h3>Detecting Concealed Information in Text and Speech</h3>
+      <p>Shengli Hu · ACL · Best Paper Award nominee</p>
+      <div class="sources"><a href="https://aclanthology.org/P19-1039/">ACL Anthology</a> <a href="/research/1440_Paper.pdf">Paper (PDF)</a> <a href="/research/acl_poster.pdf">Poster (PDF)</a> <a href="https://scholar.google.com/scholar?cluster=9261939681143435681&amp;hl=en">Scholar</a></div>
+      <details><summary>Abstract</summary><div>Motivated by infamous cheating scandals in various industries and political events, we address the problem of detecting concealed information in technical settings. In this work, we explore acoustic-prosodic and linguistic indicators of information concealment by collecting a unique corpus of professionals practicing for oral exams while concealing information. We reveal subtle signs of concealed information in speech and text, compare, and contrast them with those in deception detection literature, thus uncovering the link between concealing information and deception. We then present a series of experiments that automatically detect concealed information from text and speech. We compare the use of acoustic-prosodic, linguistic, and individual feature sets, using different machine learning models. Finally, we present a multi-task learning framework with acoustic, linguistic, and individual features, that outperforms human performance by over 15%.</div></details>
+    </div>
+  </article>
+  <article class="entry">
+    <time>2018</time>
+    <div>
+      <h3>Single Stage Prediction with Embedded Topic Modeling of Online Reviews for Mobile App Management</h3>
+      <p>Shawn Mankad, Shengli Hu, and Anandasivam Gopal · The Annals of Applied Statistics</p>
+      <div class="sources"><a href="https://doi.org/10.1214/18-AOAS1152">Journal</a> <a href="https://arxiv.org/abs/1607.07515">arXiv</a> <a href="/research/prediction_with_text.pdf">Early draft (PDF)</a> <a href="https://scholar.google.com/scholar?cluster=16918778483743284885&amp;hl=en">Scholar</a></div>
+      <details><summary>Abstract</summary><div>Mobile apps are one of the building blocks of the mobile digital economy. A differentiating feature of mobile apps to traditional enterprise software is online reviews, which are available on app marketplaces and represent a valuable source of consumer feedback on the app. We create a supervised topic modeling approach for app developers to use mobile reviews as useful sources of quality and customer feedback, thereby complementing traditional software testing. The approach is based on a constrained matrix factorization that leverages the relationship between term frequency and a given response variable in addition to co-occurrences between terms to recover topics that are both predictive of consumer sentiment and useful for understanding the underlying textual themes. The factorization can provide guidance on a single app’s performance as well as systematically compare different apps over time for benchmarking of features and consumer sentiment. We apply our approach using a dataset of over 81,000 mobile reviews over several years for two of the most reviewed online travel agent apps from the iOS and Google Play marketplaces.</div></details>
+    </div>
+  </article>
+  <article class="entry">
+    <time>2018</time>
+    <div>
+      <h3>Understanding Perceptual and Conceptual Fluency at a Large Scale</h3>
+      <p>Shengli Hu and Ali Borji · ECCV</p>
+      <div class="sources"><a href="/research/2741.pdf">Paper (PDF)</a> <a href="https://eccv2018.org/program/sessions/">Program (Meredith Hu)</a> <a href="https://scholar.google.com/scholar?cluster=16997063840262190136&amp;hl=en">Scholar</a></div>
+      <details><summary>Abstract</summary><div>We create a dataset of 543,758 logo designs spanning 39 industrial categories and 216 countries. We experiment and compare how different deep convolutional neural network (hereafter, DCNN) architectures, pretraining protocols, and weight initializations perform in predicting design memorability and likability. We propose and provide estimation methods based on training DCNNs to extract and evaluate two independent constructs for designs: perceptual distinctiveness ("perceptual fluency" metrics) and ambiguity in meaning ("conceptual fluency" metrics) of each logo. We provide evidences of causal inference that both constructs significantly affect memory for a logo design, consistent with cognitive elaboration theory. The effect on liking, however, is interactive, consistent with processing fluency (e.g., Lee and Labroo (2004), Landwehr et al. (2011).</div></details>
+    </div>
+  </article>
+  <article class="entry">
+    <time>2018</time>
+    <div>
+      <h3>Somm: Into the Model</h3>
+      <p>Shengli Hu · EMNLP</p>
+      <div class="sources"><a href="https://aclanthology.org/D18-1146/">ACL Anthology</a> <a href="/research/somm-2.pdf">Paper (PDF)</a> <a href="https://scholar.google.com/scholar?cluster=12522671834495652482&amp;hl=en">Scholar</a></div>
+      <details><summary>Abstract</summary><div>To what extent would the sommelier profession, or wine stewardess, be displaced by machine learning algorithms? There are at least three essential skills that make a sommelier: wine theory, blind tasting, and beverage service, as exemplified in the rigorous certification processes of certified sommeliers and above (advanced and master) with the most authoritative body in the industry, the Court of Master Sommelier (hereafter CMS). We propose and train corresponding machine/deep learning models that match these skills, and compare algorithmic results with real data collected from a large group of certified wine professionals. We find that our machine learning models outperform human sommeliers on most tasks --- most notably in deduction as an essential part of blind tasting, where both hierarchically supervised Latent Dirichlet Allocation outperforms sommeliers' judgment calls by over 6% in terms of F1-score; in terms of beverage service --- wine and food pairing, a modified Siamese neural networks based on BiLSTM achieves better results than sommeliers by 2%. This demonstrates, contrary to popular opinion in the industry, that the sommelier profession is at least to some extent automatable, barring economic (Kleinberg et al., 2017) and psychological (Dietvorst, 2015) complications.</div></details>
+    </div>
+  </article>
+</section>
+<section id="theses">
+  <h2>Theses</h2>
+  <article class="entry">
+    <time>2020</time>
+    <div>
+      <h3>Natural Wine: the Conundrum</h3>
+      <p>Shengli Hu · WSET Diploma in Wines</p>
+      <div class="sources"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=nmHi5_sAAAAJ&amp;citation_for_view=nmHi5_sAAAAJ:Y0pCki6q_DkC">Scholar</a></div>
+    </div>
+  </article>
+  <article class="entry">
+    <time>2019</time>
+    <div>
+      <h3>Information Design with Big Data</h3>
+      <p>Shengli Hu · PhD dissertation, Cornell University</p>
+      <div class="sources"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=nmHi5_sAAAAJ&amp;citation_for_view=nmHi5_sAAAAJ:YsMSGLbcyi4C">Scholar</a></div>
+    </div>
+  </article>
+</section>
 
-	<p> Research Interests </p>
-	<b>Substantive:</b> Computational Social Science, Cognitive Linguistics, Economics of AI, Creativity, Consumer Experience, Media/Memorable Consumption, Behavioral Economics;<br>
-	<b>Methodological:</b> Computer Vision and Natural Language Processing Applications, Counterfactual Machine Learning, Experimental Economics, Functional Data Analysis;<br>
-	<p>Research Philosophy</p>
-	I try to only publish as the first author if and only if the answers are YES to all of the following:
-	<ol>
-		<li>Am I irreplaceable in this line of work? Am I the only few in the world with the necessary skills, motivation, and interests in materializing this?</li>
-		<li>Will this work make the world/society better?</li>
-		<li>Is this one of the "I wish I did it" projects rather than "I'm glad it's done (possibly by others) and it's quite nice"?</li>
-		<li>Is it <b>NOT</b> combining hot trendy topics that many others could be working on?</li>
-	</ol>
-        <!--<b>Languages:</b> Fluent: Python, R, bash, LaTex, English, Mandarin; Intermediate: Julia, C/C++, Octave, Stata, High Valyrian, Italian, German, Spanish, French; Elementary: Ruby, JavaScript, Japanese, Hebrew.<br>-->
-<!-- <h2> Dissertation Title: Media Consumption and Consumer Experience </h2> -->
-<!-- <h2> Dissertation Committee: Shawn Mankad, Vrinda Kadiyali, Kavita Bala, Vithala Rao </h2> -->
-
-<hr>
-	<p> Selected Publications and Conferences:</p>
-	<!--Thesis for WSET Diploma in Wine: <a href="/research/D6_July2020_Shengli_Hu.pdf">Natural Wine: the Conundrum</a>. 2020. Submitted to WSET.
-	<br>
-	<br>-->
-	A Diverse and Interpretable Benchmark for Viti- and Vini-cultural Visual Understanding. In Proceedings of AAAI Conference on Artificial Intelligence (AAAI 2022) AIAFS
-Workshop.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-		We present four new datasets for viticultural and vinicultural visual understanding: iVineyard, iCellar, iGrapevine, and VinePathology. We designed, gathered data for, cleaned, and provided numerical and natural language annotations for these datasets in collaboration with domain experts with the aim of (1) accelerating AI adoption in the realms of viticulture and oenology; (2) improving data efficiency and interpretability with data collection, task formulation, and annotation processes informed by domain expertise; (3) benchmarking the performance of representation learning algorithms on a suite of challenging downstream viti- and vini-cultural tasks that go beyond standard species classification. We provide analyses of qualitative and quantitative results of downstream tasks including fine-grained visual categorization, fine-grained image retrieval, image geo-localization, and object discovery, thus shedding light on the strengths and weaknesses of feature representations across a diverse set of tasks that are of scientific importance to viticulturists and oenologists. </div>
-	<br>
-<br>
-	
-	[📕 <a style="color:red">BOOK</a>] Neural Networks and Nebbiolo --- Artificial Intelligence for Wine. 2021. Ciel d'Avril. <a href="/book/index.html"></a>
-	<button class="collapsible"> Abstract: </button>
-	<div class="content"> This book is a proof of concept for how artificial intelligence could, and should be applied to each and every aspect of the wine industry from vine to wine, to assist wine professionals in improving their professional skills, productivity, and efficiency, to change the wine industry for the better, and ultimately enrich wine consumers' experiences. We ask, answer, illustrate, and demonstrate the solutions to a diverse range of questions relevant to wine professionals and enthusiasts, including but not limited to:
-
-    <ol>
-      <li> How could AI be leveraged for <a style="color:orange">improving viticulture</a> such as vineyard management and natural disaster response?</li>
-      <li> What are the essential components and techniques to enable <a style="color:orange">speech assistants</a> like Alexa or Google Home to <a style="color:orange">answer any wine-related questions</a>? </li>
-      <li> How could AI automatically come up with reasonable <a style="color:orange">wine pairing</a> suggestions, whether it be with food, music, or art? </li>
-      <li> How could AI help flying winemakers and globe-trotting wine professionals <a style="color:orange">optimize their lifelong wine experiences</a>?</li>
-      <li> How could AI techniques tailor and optimize for each wine taster the best blind tasting strategies based on personal strengths and weaknesses? </li>
-      <li> What factors could influence bidder behaviors at <a style="color:orange">wine auctions</a>, and which auction design elements play a role in auctioneers expected revenue from the auction? How could AI methods help design the optimal auction mechanism for the auctioneer?</li>
-      <li> Are fine and rare wines worth considering of potential alternative assets relative to traditional assets for <a style="color:orange">investment</a>? How could AI improve wine collector's investment portfolio management strategies?</li>
-      <li> Could AI assist vine-growers, viticulturists, and geneticists in accurate <a style="color:orange">identification of</a> thousands of <a style="color:orange">grape varieties</a> around the globe?</li>
-      <li> What makes a great wine list? How to leverage AI to automatically <a style="color:orange">evaluate wine lists</a> objectively? How to automatically <a style="color:orange">generate wine lists</a> according to themes, preferences, moods, and occasions?</li>
-      <li> What are some AI techniques that would enable us to automatically <a style="color:orange">generate wine maps</a> according to any artistic styles?</li>
-      <li> How could we scientifically pinpoint the <a style="color:orange">causal effect of Terrior</a> versus Vigneron on wine? What are some AI techniques that would enable us to know for sure if wine's quality is caused by winemaking practices, vintage variations, climats or lieux-dits, etc.?</li>
-      <li> What makes a cocktail creative? How could we automatically <a style="color:orange">generate creative cocktail recipes</a> with AI?</li>
-    </ol> </div>
-	<br>
-	
-		<br>
-	
-	
-	
-	Detecting Domain-specific Expertise and Credibility in Text and Speech. 2020. In proceedings of <a style="color:orange">InterSpeech 2020</a>.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-		We investigate and explore the interplay of credibility and ex-pertise level in text and speech. We collect a unique domain-specific multimodal dataset  and  analyze  a  set  of  acoustic-prosodic and linguistic features in both credible and less cred-ible speech by professionals of varying expertise levels.   Ouranalyses shed light on potential indicators of domain-specificperceived credibility and expertise, as well as the interplay in-between.  Moreover, we build multimodal and multi-task deeplearning models that outperform human performance by6.2%in credibility and3.8%in expertise level, building upon state-of-the-art self-supervised pre-trained language models.  To ourknowledge,  this  is  the  first  multimodal  multi-task  study  thatanalyzes and predicts domain-specific credibility and expertiselevel at the same </div>
-	<br>
-<br>
-
-	Multimodal Detection of Crisis Events in Social Media. 2020. Joint with with Mahdi Abavisani, Liwei Wu, Joel Tetreault, Alex Jaimes. 2020. In proceedings of <a style="color:orange">Computer Vision and Pattern Recognition (CVPR)</a>.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">Recent developments in image classification and naturallanguage processing, coupled with the rapid growth in so-cial  media  usage,  have  enabled  fundamental  advances  indetecting  breaking  events  around  the  world  in  real-time.Emergency response is one such area that stands to gainfrom  these  advances.   By  processing  billions  of  texts  andimages a minute,  events can be automatically detected toenable emergency response workers to better assess rapidlyevolving  situations  and  deploy  resources  accordingly.   Todate, most event detection techniques in this area have fo-cused on image-only or text-only approaches, limiting de-tection performance and impacting the quality of informa-tion delivered to crisis response teams.   In this paper,  wepresent a new multimodal fusion method that leverages bothimages  and  texts  as  input.   In  particular,  we  introduce  across-attention  module  that  can  filter  uninformative  andmisleading  components  from  weak  modalities  on  a  sam-ple by sample basis.  In addition, we employ a multimodalgraph-based approach to stochastically transition betweenembeddings  of  different  multimodal  pairs  during  trainingto  better  regularize  the  learning  process  as  well  as  deal-ing with limited training data by constructing new matchedpairs from different samples. We show that our method out-performs the unimodal approaches and strong multimodalbaselines by a large margin on three crisis-related tasks. </div>
-	<br>
-<br>
-
-
-	
-	<!--Dissertation: <a href="/research/dissertation_hu.pdf">Information Design with Big Data</a>. 2019. Cornell University.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-		This dissertation consists of three essays that investigate the effects of information
-design from different aspects and in different business contexts.<br>
-The first essay --- information design in storytelling --- studies the impact of
-information structure in the form of induced suspense and surprise on audience
-experience in the context of movie viewing, and identifies significant impacts of
-surprise on audience experience and evaluation. By formulating the information
-design problem as a constraint optimization problem as in Ely et al. (2015), we
-propose and validate textual measures of suspense and surprise based on a merged
-dataset of movie scripts, movie features, and market outcome statistics.<br>
-The second essay --- cognitive categorization, memorability, and likability --- explores
-what makes a visual design memorable and likable by proposing and providing
-scalable methods to descriptively quantify and evaluate two cognitive processes for
-logos: (1) perceptual categorization; and (2) functional categorization. With a dataset
-consisting of 125,270 logo designs from the U.S. market, spanning 39 industry
-categories, and annotated scores of memorability and likability, we evaluate both the
-absolute and relative impacts of two forms of cognitive categorization and logo
-features on design memorability and design likability. In addition, we explore multiple
-methods for logo clustering and analyze drivers of memorability and likability. To
-validate the cognitive interpretation of our proposed measures, we further gather and
-incorporate human perceptual templates into the algorithm. We discuss managerial 
-insights for logo design.<br>
-Third essay reviews the existing research on the intersection with a focus on visual
-image data and proposes a classification scheme for the diverse range of computer
-vision methods and constructs for visual marketing that has been developed in the
-literature. The classification criteria include the nature of research questions,
-application contexts, computational methods, and forms of big data. Additionally, the
-paper provides comparative evaluations of each criterion both horizontally and
-vertically, a normative guide on the use of these systems and results under different
-situations, and an agenda for future research. 
-	</div>
-	<button class="collapsible"> Chapters: </button>
-	<div class="content">
-	<ol>
-		<li>Information Design and Audience Experience</li>
-		<li>Cognitive Categorization, Memorability, and Likability: The Case of Logo Designs</li>
-		<li>A Survey: Computer Vision for Visual Marketing</li>
-	</ol>
-	</div>
-	<br>
-	-->
-	
-		<br>
-	
-	<!--<p> Job Market Paper: </p>
-	<p> A Trip Down Memory Lane: Identifying and Reconstructing Memorable Consumer Experiences</p>
-	<ol>
-		<li> Abstract:</li>
-		<!--<li> Dataset: <a href="">Instagram 14-15</a> </li>
-		<li> Code: <a href=""> Github Link</a></li>
-	</ol>
-	
-	<p> Languages and Visual Perception </p>
-	<ol>
-		<li> Abstract:</li>
-		<li> Dataset: <a href=""> Instagram 14-15 </a></li>
-		<li> Code: <a href=""> Github Link</a></li>
-	</ol>
-
-	<p>Information Design in Storytelling: Empirical Evidences from the Media and Entertainment Industry</p>
-	<ol>
-		<li> <a href="/research/info_design_otim.pdf"> Slides </a></li>
-		<li> Abstract: This paper develops new measures of suspense and surprise in multiple distinct contexts and document robust heterogenous effects of how experienced surprise drives consumer experience and market outcomes. We motivate our analysis using Ely, Frankel and Kamenicas (2015) model of demand for non-instrumental information goods, which prescribes how suspense and surprise (and possibly other aspects of belief dynamics) shape the experienced utility function of consumers. To test the idea of the model, we develop analogous yet distinct measures of (1) functional, (2) textual, and (3) visual in corresponding contexts: (1) NFL viewership, (2) movie consumption, and (3) logo designs. We find that experienced surprise (1) Granger causes more audience response and more positive sentiments towards NFL games, (2) leads to higher evaluation of movies, and (3) correlates with greater memorability of logos, whereas suspense appears to be less effective.</li>
-		<li> Presented at Marketing Science Conference at USC Marshall School, June. 2017; Cornell JGSM, 2018.</li>
-	</ol>
-	
-	<p>Cognitive Categorization, Memorability, and Likability</p>
-	<ol>
-		<li><a href=""> Slides</a> for ICCV MBC Workshop</li>
-		<li><a href=""> Previous title: A Neural Algorithm for Visual Design</a></li>
-		
-	</ol>
-	<p>A Survey: Quantitative Marketing and Computer Vision</p>
-	<ol>
-		<li><a href=""> Draft</a> </li>		
-	</ol>
-	
-<hr>-->
-	
-	Detecting Concealed Information in Text and Speech. 2019. In proceedings of <a href="http://www.acl2019.org/EN/index.xhtml"><font color="orange">Association for Computational Linguistics (ACL)</font></a>. <a href="/research/1440_Paper.pdf">[pdf]</a> <a href="/research/acl_poster.pdf">[poster]</a> <font color="red">[🏆 Best Paper Award Nominee]</font>
-	<button class="collapsible"> Abstract: </button>
-	<div class="content"> Motivated by infamous cheating scandals in various industries and political events, we address the problem of detecting concealed information in technical settings. In this work, we explore acoustic-prosodic and linguistic indicators of information concealment by collecting a unique corpus of professionals practicing for oral exams while concealing information. We reveal subtle signs of concealed information in speech and text, compare, and contrast them with those in deception detection literature, thus uncovering the link between concealing information and deception. We then present a series of experiments that automatically detect concealed information from text and speech. We compare the use of acoustic-prosodic, linguistic, and individual feature sets, using different machine learning models. Finally, we present a multi-task learning framework with acoustic, linguistic, and individual features, that outperforms humman performance by over 15%.</div>
-	<br>
-		<br>
-	
-	
-	
-	Single Stage Prediction with Embedded Topic Modeling of Online Reviews for Mobile App Development and Management. 2018. Joint work with <a href="http://mankad-research.hosting.cornell.edu">Shawn Mankad</a> and <a href="http://scholar.rhsmith.umd.edu/anandgopal/home?destination=home">Anandasivam Gopal</a>. 
-	<a href="https://www.imstat.org/journals-and-publications/annals-of-applied-statistics/"><font color="orange">Annals of Applied Statistics</font></a>. <a href="/research/prediction_with_text.pdf">[pdf]</a> <a href="https://arxiv.org/">[ArXiv]</a>.
-	 <button class="collapsible"> Abstract: </button>
-	<div class="content"> Mobile apps are one of the building blocks of the mobile digital economy. A
-differentiating feature of mobile apps to traditional enterprise software is online
-reviews, which are available on app marketplaces and represent a valuable source
-of consumer feedback on the app. We create a supervised topic modeling approach
-for app developers to use mobile reviews as useful sources of quality and customer
-feedback, thereby complementing traditional software testing. The approach is
-based on a constrained matrix factorization that leverages the relationship between
-term frequency and a given response variable in addition to co-occurrences between
-terms to recover topics that are both predictive of consumer sentiment and useful
-for understanding the underlying textual themes. The factorization can provide
-guidance on a single app’s performance as well as systematically compare different
-apps over time for benchmarking of features and consumer sentiment. We apply
-our approach using a dataset of over 81,000 mobile reviews over several years for
-two of the most reviewed online travel agent apps from the iOS and Google Play
-marketplaces.</div>
-<br>
-		<br>
-	
-	
-	
-	Understanding Perceptual and Conceptual Fluency at a Large Scale. 2018. In proceedings of <a href="https://eccv2018.org/"><font color="orange">European Conference on Computer Vision (ECCV)</font></a>. <a href="/research/2741.pdf">[pdf]</a>
-	<!--<li> Data Release: Part I, Part II, Part III, Part IV </li>
-	<li> Demo </li>-->
-	<button class="collapsible">Abstract: </button> 
-	<div class="content">We create a dataset of 543,758 logo designs spanning 39 industrial categories and 216 countries. We experiment and compare how different deep convolutional neural network (hereafter, DCNN) architectures, pretraining protocols, 
-and weight initializations perform in predicting design memorability and likability. We propose and provide estimation methods based on training DCNNs to extract and evaluate two independent constructs for designs: perceptual distinctiveness ("perceptual fluency" metrics) and ambiguity in meaning ("conceptual fluency" metrics) of each logo. 
-			We provide evidences of causal inference that both constructs significantly affect memory for a logo design, consistent with cognitive elaboration theory. 
-			The effect on liking, however, is interactive, consistent with processing fluency (e.g., Lee and Labroo (2004), Landwehr et al. (2011). 
-		</div>
-<br>
-	
-		<br>
-	
-	
-	Somm: Into the Models. 2018. In proceedings of <a href="http://emnlp2018.org/"><font color="orange">Empirical Methods in Natural Language Processing (EMNLP)</font></li>. <a href="/research/somm-2.pdf">[pdf]</a>
-	<button class="collapsible"> Abstract: </button> 
-	<div class="content">To what extent would the sommelier profession, or wine stewardess, be displaced by machine learning algorithms? There are at least three essential skills that make a sommelier: wine theory, blind tasting, and beverage service, as exemplified in the rigorous certification processes of certified sommeliers and above (advanced and master) with the most authoritative body in the industry, the Court of Master Sommelier (hereafter CMS). 
-				We propose and train corresponding machine/deep learning models that match these skills, and compare algorithmic results with real data collected from a large group of certified wine professionals. We find that our machine learning models outperform human sommeliers on most tasks --- most notably in deduction as an essential part of blind tasting, where both hierarchically supervised Latent Dirichlet Allocation outperforms sommeliers' judgment calls by over 6% in terms of F1-score; in terms of beverage service --- wine and food pairing, a modified Siamese neural networks based on BiLSTM achieves better results than sommeliers by 2%. This demonstrates, contrary to popular opinion in the industry, that the sommelier profession is at least to some extent automatable, barring economic (Kleinberg et al., 2017) and psychological (Dietvorst, 2015) complications.
-			</div>
-<br>
-	
-		<br>
-	
-	
-	Never Tell Me The Odds: How Belief Dynamics Shape Audience Experience in Sports. 2017. 
-	<a href=""> NLP+CSS, <font color="orange">Association for Computational Linguistics</font>, Vancouver, Canada, 2017</a>. <a href=""> [slides]</a>
-	<button class="collapsible"> Abstract: </button> 
-	<div class="content">
-		Why do people watch movies, attend sports events, read news or novels? What are the underlying drivers of their experienced 
-		utility while consuming such experiential goods? Using social media sentiments as proxies for audience experience, we explore how
-belief dynamics manifest in the form of suspense, surprise, prior expectations, and peak-end effects, drawing on theories in behavioral economics 
-		and media psychology. While there has been extensive prior work looking into the predictive power of consumer 
-		sentiment, its antecedents and drivers in the setting of experiential goods have rarely been studied. 
-		We combine sentiment analysis with time series analysis (functional linear models and vector autoregressive models) 
-		and provide an integrated framework for experienced utility estimation. We uncover evidences of greater effects of 
-		experienced surprise than suspense at the ending, moderated by prior expectations in the setting of sporting events.</div>
-	
-	<br>
-		<br>
-	
-	
-	Understanding Perceptual and Visual Fluency at a Large Scale. 2017. <a href="https://sites.google.com/site/mbcc2017w/home">Mutual Benefits of Cognitive and Computer Vision</a> Workshop at <a href="http://iccv2017.thecvf.com/"><font color="orange">International Conference on Computer Vision (ICCV)</font></a>. <a href="">[pdf]</a>
-<div class="content">
 </div>
-<br>
-		<br>
-	
-	
-	Information Design and Audience Experience. 2017. <font color="orange">Marketing Science Conference</font>. Los Angeles. CA.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-	</div>
-	<br>
-	
-		<br>
-	
-	
-	
-	Dynamics of Ideation in Crowdsourcing Platforms. 2013. <font color="orange">The Institute for Operations Research and the Management Sciences (INFORMS)</font> Annual Conference. Phoenix, AZ.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-	</div>
-	<br>
-	
-		<br>
-	
-	
-	
-	
-	Managing Green Supply: Carbon Labeling Implications in Supply Chains. 2012. <font color="orange">INFORMS</font> International Conference. Beijing. China.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-	</div>
-	<br>
-	<hr>
-	
-		<br>
-	
-	
-	
-	<p> Selected Work in Progress: </p>
-	
-	Acoustic-prosodic Indicators of Concealed Information in Text and Speech.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-	</div>
-	<br>
-	Linguistic Indicators of Concealed Information in Text and Speech.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-	</div>
-	<br>
-	A Trip Down Memory Lane: Identifying and 3D Reconstructing Memorable Experiences in the Wild.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-	</div>
-	
-	<br>
-	Playlist Curation and the Consumption of Music
-	<!--Data: Last.fm, MusicBrain, BillBoard Charts, Lyrics -->
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">As  the  streaming  music  industry  gains  momentum,  music  play-listing  has  become  the  new battle field  for  major  streaming  service  providers.  We  study  the  role  of  play-lists  in  shaping  consumer  music  listening  behavior  by  asking  two  questions:  (1)  given  a  music  play-list (a  sequence  of  tracks),  
-		how  should  we  specify  and  estimate  a  utility  function  of  for  an  in-dividual  consumer?  
-		(2)  how  does  a  consumer  create  her  own  music  play-lists  given  whatshe  has  listened  to  in  the  past?  
-		We  propose  a  two-stage  sequence  model  based  on  Long Short-Term  Memory  recurrent  neural  networks  combined  
-		with  explicit  and  implicit  preferences  for  individual  tracks  from  a  hazard  and  a  discrete  choice  model.  
-		In  the  first  stage, consumers  encode  tracks  they  have  listened  to  into  their  memory,  represented  as  sequence 
-		embeddings  augmented  by  revealed  preferences;  in  the  second  stage,  they  create  their  ownpersonal  play-lists  
-		based  on  retrieved  memory  encoded  in  the  first  stage.  We  model  and visualize  consumers'  music  memory  
-		formation  and  retrieval  processes  of  consumers  using  a dataset  of  consumer  music  streaming  and  play-listing  
-		behavior.  We  find  great  consumer  heterogeneity  and  uncover  three  patterns  in  play-listing  behaviors  ---  
-		(1)”narrow  bracketing”;(2) ”bunching”;  (3) ”Peter Pan”,  given  revealed  preferences  for  individual  tracks.</div>
-	<br>
-	
-	<!--[BOOK] Somm: Into the Model --- When Sommelier Meets Data Science <br>
-	
-	"A Labor of Love, for data scientists curious about wine, and sommeliers curious about data science."
-	
-	<button class="collapsible"> Current Chapters: </button>
-	<div class="content">
-	<ol>
-	<li>Critiquing the Critics: Computational Linguistics for Exploring Wine Reviews (Decanter, Vinous, Wine Enthusiast, Wine Spectator)</li>
-	<li>Critiquing the Critics: Interactive Visualization for Exploring Wine Reviews (Ditto)</li>
-	<li>SommTalk --- Wine Theory: NLP, and Question Answering </li>
-	<li>SommTalk --- Blind Tasting: Decision Trees, Random Forests, and Beyond </li>
-	<li>SommTalk --- Blind Tasting: Structured Prediction (HMC, StructSVM) </li>
-	<li>SommTalk --- Blind Tasting: Hierarchical Supervised Latent Dirichlet Allocation and Graphical Models </li>
-	<li>SommTalk --- Food and Wine Pairing: Siamese Neural Networks </li>
-	<li>SommTalk --- Cocktails: Dynamic Networks Analysis </li>
-	<li>Varietals/Varieties/Vitis Vinifera: Word Embeddings, t-SNE, and Dimension Reduction </li>
-	<li>Dishing Up Dirt, Sizing Up Soil: Regression Discontinuity and Difference-in-Differences (DID) </li>
-	<li>Minerality: Natural Experiments for Causal Inference </li>
-	<li>Vintages vs. Producers: 3D Visualization, Hypothesis Testing, and Dynamic Topic Models</li>
-	<li>Synesthesia for Experience Enhancement: Convolutional Neural Networks and Multi-modal Learning</li>
-	<li>Wine Fads and Palate Evolution: Time Series Analysis and Granger Causality </li>
-	<li>Sake: Natural Language Processing for Japanese (, and Chinese) </li>
-	<li>Italian Noble Whites for Italy Cultural Tours: 3D Reconstruction of Memorable Experiences </li>
 
-	<li> More to Come...</li>
-		</ol></div>
-	-->
-	<!--<hr>
-	<p> Datasets that I have scraped or gathered: </p>
-	<ol>
-		<li> Over 5 mil Instagram user uploaded images, 2015-2016, with rich metadata; </li>
-		<li> Over 5 hundred thousand Logo Designs, with metadata; </li>
-		<li> Over 1.3 mil wine reviews by sommeliers gathered from Vinous, Decanter, Wine Spectator, and Wine Enthusiast, merged with viticultural, vinicultural, and geographical data hand-crafted myself based on resources from CMS, GuildSomm, and SWE.</li>
-		<li> Over 2 mil Book Cover Designs, with rich metadata and textual synopses and reviews; </li>
-		<li> Over 1,500 Movie Scrips, with rich metadata, merged with marketing statistics;</li>
-		<li> Over 2 mil user music streaming data, 2014-2015, with rich metadata, merged with billboard datasets;</li>
-		<li> Hydrated Election Tweets;</li>
-		<li> NFL Tweets combined with Play-by-play stats;</li>
-		<li> Crowdsourcing/start-up pitching video clips (2TB);</li>
-		<li> Many more...</li>
-	</ol>
-	<h5> Please feel free to contact me for collaboration with my datasets if interested.</h5>
--->
-	
-	<hr>
-	<p> Selected Resting Papers: </p>
-	 An Evolutionary Theory of Creativity and Ideation. 2015.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-	</div>
-	<br>
-		
-	Harbingers of Entrepreneurial Failure: Evidence from Half A Million Business Pitches. 2016.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-	</div>
-	<br>
-	
-	Decentralized Matching in Supply Chains: An Experimental Investigation. 2014.
-	<button class="collapsible"> Abstract: </button>
-	<div class="content">
-	</div>
-	<br>
-  <!-- <hr>
-	 <p><a href="https://www.dropbox.com/s/wj3mj8he6m8e4ls/ws.pdf?dl=0"> Future Research Plans 2017- </a></p>
-	<ol>
-		<li> IPIPs: An Image-based Personalized Itinerary Planning System for Consumer Experience Curation</li>
-		<li> Brand Storytelling with Artificial Neural Networks and Crowdsourcing</li>
-		<li> An Intelligent and Interactive Consumer Search Engine for Design Products </li>
-		<li> Multi-modal Recommender Systems for Ambiguous Preferences </li>
-		<li></li>
-	</ol>-->
-
+  </main>
   
-<script>
-var coll = document.getElementsByClassName("collapsible");
-var i;
-
-for (i = 0; i < coll.length; i++) {
-  coll[i].addEventListener("click", function() {
-    this.classList.toggle("active");
-    var content = this.nextElementSibling;
-    if (content.style.display === "block") {
-      content.style.display = "none";
-    } else {
-      content.style.display = "block";
-    }
-  });
-}
-</script>
-</div><!-- /.blurb -->
+</body>
+</html>

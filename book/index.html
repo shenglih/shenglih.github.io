@@ -1,387 +1,135 @@
----
-layout: default
-title: Book
----
-<div class="blurb">
-
-
-      <link rel="stylesheet" type="text/css" href="{{site.baseurl}}/css/main.css">
-    <!--<link rel="stylesheet" type="text/css" href="inspector.css">-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!--<meta charset="utf-8">-->
-  <script src="https://ai-somm.com/d3.v4.min.js" charset="utf-8"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/webfont/1.6.28/webfontloader.js"></script>
-<link rel="stylesheet" href="https://ai-somm.github.io/font-awesome.min.css">
-
-
-    <meta name='viewport' content='initial-scale=1,maximum-scale=1,user-scalable=no' />
-    <script src='https://api.tiles.mapbox.com/mapbox-gl-js/v2.1.1/mapbox-gl.js'></script>
-    <script src='https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v4.7.0/mapbox-gl-geocoder.min.js'></script>
-<link rel='stylesheet' href='https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v4.7.0/mapbox-gl-geocoder.css' type='text/css' />
-    <link href='https://api.tiles.mapbox.com/mapbox-gl-js/v2.1.1/mapbox-gl.css' rel='stylesheet' />
-
-  <style>
-
-#map {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 100%;
-  color: navy;
-}
-
-.fa {
-  padding: 7px;
-  font-size: 15px;
-  width: 15px;
-  text-align: center;
-  text-decoration: none;
-  margin: 2px 1px;
-  border-radius: 50%;
-}
-
-.fa:hover {
-    opacity: 0.7;
-}
-
-.fa-facebook {
-  background: #3B5998;
-  color: white;
-}
-
-.fa-twitter {
-  background: #55ACEE;
-  color: white;
-}
-
-.fa-google {
-  background: #dd4b39;
-  color: white;
-}
-
-.fa-github {
-  background: black;
-  color: white;
-}
-  
-.fa-linkedin {
-  background: #007bb5;
-  color: white;
-}
-
-.fa-youtube {
-  background: #bb0000;
-  color: white;
-}
-
-.fa-instagram {
-  background: #125688;
-  color: white;
-}
-
-.fa-pinterest {
-  background: #cb2027;
-  color: white;
-}
-
-.fa-snapchat-ghost {
-  background: #fffc00;
-  color: white;
-  text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
-}
-
-.fa-skype {
-  background: #00aff0;
-  color: white;
-}
-
-.fa-android {
-  background: #a4c639;
-  color: white;
-}
-
-.fa-dribbble {
-  background: #ea4c89;
-  color: white;
-}
-
-.fa-vimeo {
-  background: #45bbff;
-  color: white;
-}
-
-.fa-tumblr {
-  background: #2c4762;
-  color: white;
-}
-
-.fa-vine {
-  background: #00b489;
-  color: white;
-}
-
-.fa-foursquare {
-  background: #45bbff;
-  color: white;
-}
-
-.fa-stumbleupon {
-  background: #eb4924;
-  color: white;
-}
-
-.fa-flickr {
-  background: #f40083;
-  color: white;
-}
-
-.fa-yahoo {
-  background: #430297;
-  color: white;
-}
-
-.fa-soundcloud {
-  background: #ff5500;
-  color: white;
-}
-
-.fa-mail-forward {
-  background: #eb4924;
-  color: white;
-}
-
-.fa-reddit {
-  background: #ff5700;
-  color: white;
-}
-
-.fa-rss {
-  background: #ff6600;
-  color: white;
-}
-  
-.fa-delicious {
-  background: #2c4762;
-  color: white;
-
-}
-
-    @font-face {
-      font-family: xkcd;
-      src: url('https://cdn.rawgit.com/ipython/xkcd-font/master/xkcd-script/font/xkcd-script.woff') format('woff');
-    }
-    .xkcd {
-      font-family: xkcd;
-    }    
-
-    .navbar {
-  overflow: hidden;
-  background-color: #333;
-}
-
-.navbar a {
-  float: left;
-  font-size: 18px;
-  color: white;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
-}
-
-.dropdown {
-  float: left;
-  overflow: hidden;
-}
-
-.dropdown .dropbtn {
-  font-size: 16px;  
-  border: none;
-  outline: none;
-  color: aliceblue;
-  padding: 14px 16px;
-  background-color: inherit;
-  font-family: inherit;
-  margin: 0;
-}
-
-.navbar a:hover, .dropdown:hover .dropbtn {
-  background-color: red;
-}
-
-.dropdown-content {
-  display: none;
-  position: absolute;
-  background-color: inherit;
-  min-width: 160px;
-  box-shadow: 0px 8px 16px 0px #fff;
-  z-index: 1;
-}
-
-.dropdown-content a {
-  float: none;
-  color: white;
-  padding: 12px 16px;
-  text-decoration: none;
-  display: block;
-  text-align: left;
-  height: inherit;
-  width: inherit;
-}
-
-.dropdown-content a:hover {
-  background-color: red;
-}
-
-.dropdown:hover .dropdown-content {
-  display: block;
-
-body {
-  font: 16px sans-serif;
-  background-color: black;
-  color: white;
-}
-
-.axis path,
-.axis line {
-  fill: none;
-  stroke: #fff;
-  shape-rendering: crispEdges;
-}
-
-.dot {
-  stroke: #fff;
-}
-
-.tooltip {
-  position: absolute;
-  width: 200px;
-  height: 28px;
-  pointer-events: none;
-}
-h1 {
-    text-align: center;
-    }
-
-    h2 {
-    text-align: left;
-    } 
-</style>
-
-<div class="blurb">
-  <img src="https://ai-somm.com/book/cover.png" alt="bookcover" width="50%">
-<h4 class='xkcd'>Neural Networks and Nebbiolo: Artificial Intelligence for Wine.</h4>
-
-<h5 class='xkcd'><a href="https://www.amazon.com/Neural-Networks-Nebbiolo-Artificial-Intelligence/dp/0578959143/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=">Released</a> in September 2021!</h5>
-
-  <h4 class='xkcd' style="color:orange" name="intro">About the Book</h4>
-<h5 class='xkcd'>
-
-This book is a proof of concept for how artificial intelligence could, and should be applied to each and every aspect of the wine industry from vine to wine, to assist wine professionals in improving their professional skills, productivity, and efficiency, to change the wine industry for the better, and ultimately enrich wine consumers' experiences. We ask, answer, illustrate, and demonstrate the solutions to a diverse range of questions relevant to wine professionals and enthusiasts, including but not limited to:
-
+  <meta name="theme-color" content="#fbf9f3">
+  <title>Neural Networks and Nebbiolo · Shengli Hu</title>
+  <link rel="icon" href="/assets/personal/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/personal/site.css">
+  <script defer src="/assets/personal/site.js"></script>
+</head>
+<body class="personal">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="bound">
+      <a class="signature" href="/" aria-label="Shengli Hu home"><img src="/assets/personal/monogram.svg" width="70" height="45" alt=""></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" hidden>Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+      <nav id="site-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/research/">Research</a>
+        <details class="drop">
+          <summary>Study <svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></summary>
+          <div class="flyout">
+            <a href="/study/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10l1.5 8a6.6 6.6 0 0 1-13 0L7 2Zm-1 6c4 3 8-2 12 0m-6 8v6m-5 0h10"/></svg>Wine Study</a>
+            <a href="/book/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 2 4v15c3 0 7 0 10 2 3-2 7-2 10-2V4c-3 0-7 0-10 2Zm0 0v15"/></svg>Book</a>
+            <a href="/study/music/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-3v13M9 9l12-3M9 18a3.5 2.8-20 1 1-7 2 3.5 2.8-20 1 1 7-2Zm12-3a3.5 2.8-20 1 1-7 2 3.5 2.8-20 1 1 7-2Z"/></svg>Music</a>
+            <a href="/study/art/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zM2 17l6-6 5 5 3-3 6 5M17 9a1.6 1.6 0 1 1-3.2 0A1.6 1.6 0 0 1 17 9Z"/></svg>Art</a>
+            <a href="/theater/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20v18H2zM12 3Q11 12 2 14m20 0Q13 12 12 3M2 14q4 1 5 7m10 0q1-6 5-7M7 3q0 5-5 7m20 0q-5-2-5-7"/></svg>Theater</a>
+          </div>
+        </details>
+        <a href="/cats/">Cats</a>
+      </nav>
+      <a class="contact" href="mailto:shenglihu1224@gmail.com" aria-label="Email Shengli Hu" title="Email Shengli Hu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+      </a>
+    </div>
+  </header>
+  <main id="content">
+    <article class="prose">
+  <img class="book-cover" src="/assets/personal/book.webp" alt="Cover of Neural Networks and Nebbiolo">
+  <div class="eyebrow">Shengli Hu · September 2021</div>
+  <h1>Neural Networks and Nebbiolo</h1>
+  <h3><i>Artificial Intelligence for Wine</i></h3>
+  <p>How can a computer recognize a grape variety? Can a model help a sommelier pair dinner with a bottle of wine? My book explores how artificial intelligence can help people who grow, make, sell, and study wine.</p>
+  <p><a href="https://www.amazon.com/dp/0578959143">Find the book</a> · <a href="https://ai-somm.github.io">AI for Wine</a> · <a href="/book/contents.pdf">Contents (PDF)</a></p>
+  <details id="intro"><summary>Questions in the book</summary>
     <ol>
-      <li> How could AI be leveraged for <a style="color:orange">improving viticulture</a> such as vineyard management and natural disaster response?</li>
-      <li> What are the essential components and techniques to enable <a style="color:orange">speech assistants</a> like Alexa or Google Home to <a style="color:orange">answer any wine-related questions</a>? </li>
-      <li> How could AI automatically come up with reasonable <a style="color:orange">wine pairing</a> suggestions, whether it be with food, music, or art? </li>
-      <li> How could AI help flying winemakers and globe-trotting wine professionals <a style="color:orange">optimize their lifelong wine experiences</a>?</li>
+      <li> How could AI be leveraged for <em>improving viticulture</em> such as vineyard management and natural disaster response?</li>
+      <li> What are the essential components and techniques to enable <em>speech assistants</em> like Alexa or Google Home to <em>answer any wine-related questions</em>? </li>
+      <li> How could AI automatically come up with reasonable <em>wine pairing</em> suggestions, whether it be with food, music, or art? </li>
+      <li> How could AI help flying winemakers and globe-trotting wine professionals <em>optimize their lifelong wine experiences</em>?</li>
       <li> How could AI techniques tailor and optimize for each wine taster the best blind tasting strategies based on personal strengths and weaknesses? </li>
-      <li> What factors could influence bidder behaviors at <a style="color:orange">wine auctions</a>, and which auction design elements play a role in auctioneers expected revenue from the auction? How could AI methods help design the optimal auction mechanism for the auctioneer?</li>
-      <li> Are fine and rare wines worth considering of potential alternative assets relative to traditional assets for <a style="color:orange">investment</a>? How could AI improve wine collector's investment portfolio management strategies?</li>
-      <li> Could AI assist vine-growers, viticulturists, and geneticists in accurate <a style="color:orange">identification of</a> thousands of <a style="color:orange">grape varieties</a> around the globe?</li>
-      <li> What makes a great wine list? How to leverage AI to automatically <a style="color:orange">evaluate wine lists</a> objectively? How to automatically <a style="color:orange">generate wine lists</a> according to themes, preferences, moods, and occasions?</li>
-      <li> What are some AI techniques that would enable us to automatically <a style="color:orange">generate wine maps</a> according to any artistic styles?</li>
-      <li> How could we scientifically pinpoint the <a style="color:orange">causal effect of Terrior</a> versus Vigneron on wine? What are some AI techniques that would enable us to know for sure if wine's quality is caused by winemaking practices, vintage variations, climats or lieux-dits, etc.?</li>
-      <li> What makes a cocktail creative? How could we automatically <a style="color:orange">generate creative cocktail recipes</a> with AI?</li>
-    </ol> 
+      <li> What factors could influence bidder behaviors at <em>wine auctions</em>, and which auction design elements play a role in auctioneers expected revenue from the auction? How could AI methods help design the optimal auction mechanism for the auctioneer?</li>
+      <li> Are fine and rare wines worth considering of potential alternative assets relative to traditional assets for <em>investment</em>? How could AI improve wine collector's investment portfolio management strategies?</li>
+      <li> Could AI assist vine-growers, viticulturists, and geneticists in accurate <em>identification of</em> thousands of <em>grape varieties</em> around the globe?</li>
+      <li> What makes a great wine list? How to leverage AI to automatically <em>evaluate wine lists</em> objectively? How to automatically <em>generate wine lists</em> according to themes, preferences, moods, and occasions?</li>
+      <li> What are some AI techniques that would enable us to automatically <em>generate wine maps</em> according to any artistic styles?</li>
+      <li> How could we scientifically pinpoint the <em>causal effect of Terrior</em> versus Vigneron on wine? What are some AI techniques that would enable us to know for sure if wine's quality is caused by winemaking practices, vintage variations, climats or lieux-dits, etc.?</li>
+      <li> What makes a cocktail creative? How could we automatically <em>generate creative cocktail recipes</em> with AI?</li>
+    </ol>
+  </details>
+  <details id="preview"><summary>Chapter previews</summary>
+    <p>
+<b>Chapter 1</b> discusses in-depth about what wine professionals and enthusiasts love (and hate): <em>blind tasting</em>. It has been an essential part of training for wine professionals. However, it does appears that everyone has his or her own unique marker or method, on top of the generally accepted so-called ``deductive tasting``. I detail some of the many schools of thought about how to conduct deductive tasting, highlighting their major flaws and inconsistencies, while illustrating how this exact problem corresponds to some of the most classic machine learning methods, which in turn could be used to prevent pitfalls and identify the optimal strategy of deduction.
+</p>
 
-  </h5>
+<p>
+<b>Chapter 2</b> gets into the weeds of the vast body of <b>wine knowledge</b> touching on various distinct yet intertwined subjects such as geology, geography, chemistry, viticulture, viniculture, economics, etc. A solid grasp of a large body of wine knowledge is fundamental to being a qualified wine professional, just as how knowledge graphs are fundamental to various AI models and their generalizability and flexibility. We recount the important roles knowledge graphs have been playing in modern AI ecosystems, and illustrate with examples how knowledge graphs could be integrated to build question-answering systems like chatbox applications tailored to the wine industry.
+</p>
 
-<h4 class='xkcd' style="color:orange" name="author">About the Author</h4>
-<div class="container">
-<img src="/book/portrait12.jpg" alt="Avartar" width="35%" align=”right”>
-  <br>
+<p>
+<b>Chapter 3</b> broaches the classic topic of <b>wine pairing</b>, whether it be with food, or music and art. Given the textual description of a dish and the identify of a bottle of wine, how could AI methods be used to help determine their compatibility? Given a random food image, how would AI models recommend a wine to pair with, with rationales? Furthermore, given a bottle wine, how could we generate a recipe for a dish that goes well with it, with personal preference customization? We will break down each of the scenarios, and explain AI solutions module by module.
+</p>
 
-<h5 class='xkcd'>
-Shengli Hu is an AI research scientist in New York City. Her research experience and interests lie in intersdisciplinary research bridging social sciences, computational linguistics, computer vision, and speech. She has published in top conferences and journals in natural language
+<p>
+<b>Chapter 4</b> explores the colorful landscape of <b>wine maps</b>, by comparing various wine map collections and cartography projects. Map-making, or cartography, has long been a labor intensive and time-consuming process that requires extensive and in-depth knowledge of visual design, geography, perception, aesthetics, etc., on the part of cartographers or designers, despite the powerful modern softwares like Adobe Illustrator and ArcGIS that have partially eased the process. When it comes artisanal wine maps that are artistically stylized, however, manual hand-drawing appears inevitable. Could AI help automatically generate artistic maps with style and precision in no time? The answer is yes, yet not without challenges.
+
+</p>
+
+<p>
+<b>Chapter 5</b> describes the phenomena of <b>flying winemakers</b>, and globe-trotting wine professionals and enthusiasts, and introduces the wine equivalents of the fun game <a href="https://www.geoguessr.com">GeoGuesser</a>: VineyardGuesser --- given an image of a vineyard, guess where it is located in the world, and CellarGuesser --- given an image of a cellar, guess which winery it is! Can you achieve more correct guesses than our AI Guesser? You might be surprised. We will discuss the ins and outs of image geolocalization and how it applies to vineyards and cellars.
+
+<p>
+<b>Chapter 6</b> details the fascinating world of <b>grape varieties</b>. Which grape varieties in the world are similar in terms of fruit profile, or structure, or growing patterns? What are the varieties that share something in common with both Riesling and Viognier? To answer such questions and many more, with the help of some of the widely used methods in AI, we produce a comprehensive map of the world's thousands vitis vinifera, from which links and associations among grape varieties could be easily identified. Could AI help with grape variety identification in the vineyard with a single photo of the grape vine on the ground? The answers are indeed positive, with the help of fine-grained visual classification applications in computer vision.
+</p>
+
+<p>
+<b>Chapter 7</b> maps out the kaleidoscopic space of (craft) <b>cocktails</b> as a semantic network. What makes a cocktail creative? There is a popular misconception that a great idea strikes from out of the blue, much like the apple that supposedly fell on Newton’s head. In fact, almost every idea, no matter how groundbreaking or innovative, depends closely on those that came before. We analyze the creativity of craft cocktails through the lens of semantic networks and network theory, and provide creative tools and insights for aspiring mixologists. Furthermore, with the help of recent advancement in text generation technologies, we demonstrate how to automatically generate creative cocktail recipes, given minimal inputs.
+
+
+
+</p>
+
+<p>
+<b>Chapter 8</b> examines some of the world's best curated <b>wine lists</b> and explores what makes a great wine list in a data-driven manner. We introduce AI methods particularly adapted to parse a wine list, provide a comprehensive evaluation of any given wine list, and ultimately, generate a wine list given certain constraints such as budget, restaurant theme, perceived creativity, target consumer segments, etc., envisioning the future of AI assistants to wine directors at Michelin-starred restaurants and rustic bistros alike.
+
+
+</p>
+
+<p>
+<b>Chapter 9</b> seeks to tease out the <b>causal effects of Terrior vs. Vignerons</b> on wine quality, as opposed to spurious correlation, by introducing the most classic methods of causal inference in Econometrics and Statistical Learning, as well as their modern renditions in AI research.
+
+
+</p>
+
+<p>
+<b>Chapter 10</b> touches on the good old problem of trust-building among supply chain partners in the wine industry. Unsurprisingly, this is by no means a problem unique to the wine industry, therefore we review research efforts and practical insights over the past decade or so on the topics of <b>automatic deception detection</b>, and <b>information concealment detection in text and speech</b> with practical demos as potential solutions to such issues in the wine industry.
+
+</p>
+
+<p>
+<b>Chapter 11</b> elaborates on the worldwide <b>wine auction</b> scene. What are the optimal strategies for the auctioneer and the bidders, respectively? What are some pitfalls corresponding to different mechanism designs from the perspective of wine bidders? How could we induce truth-telling and perhaps greater market efficiency with mechanism design of auctions? In this chapter, we delve deep into the classic game theory and mechanism design that prove wildly relevant in the modern world, and how deep learning has changed the landscape for the better during the past decade.
+</p>
+
+<p>
+<b>Chapter 12</b> summarizes the entire life cycle of wine from vine to glass, with various interactive visualizations of viticulture and viniculture processes and strategies. More importantly, I detail existing and potential applications of AI techniques to every step of the production production and distribution processes by conducting a comprehensive review of the landscape of <b>AI for Agriculture</b> or <b>Viticulture</b>, <b>AI for Disaster and Crisis Response</b>, <b>AI for Logistics</b>, and <b>AI for Marketing</b>.
+</p>
+
+<p>
+<b>Chapter 13</b> details the ever-increasing popularity of wine as an alternative asset of <b>investment</b>, which is no longer exclusive to the most wealthy bunch. How does wine compare to traditional assets in terms of volatility, return on investment, etc., regardless of how wine funds keep painting you rosy pictures? What are the optimal portfolio management strategies when it comes to wine investment? What are some behavioral pitfalls to avoid when investing alternative assets like wine? And how and which AI techniques could best assist you in making the best-informed investment decisions?
+</p>
+  </details>
+  <details id="author"><summary>About the author</summary>
+    <p><img class="author" loading="lazy" src="/book/portrait12.jpg" alt="Shengli Hu">Shengli Hu is an AI research scientist in New York City. Her research experience and interests lie in interdisciplinary research bridging social sciences, computational linguistics, computer vision, and speech. She has published in top conferences and journals in natural language
 processing, computer vision, speech, and applied statistics including Association of Computational
-Linguistics (<a style="color:orange">ACL</a>), Empirical Methods in Natural Language Processing (<a style="color:orange">EMNLP</a>), European
-Conference on Computer Vision (<a style="color:orange">ECCV</a>), Computer Vision and Pattern Recognition (<a style="color:orange">CVPR</a>), <a style="color:orange">InterSpeech</a>, and Annals of Applied Statistics (<a style="color:orange">AoAS</a>). Her research works have been featured in <a style="color:orange">spotlight talks</a>, and nominated for <a style="color:orange">Best Paper Award</a>. Shengli Hu received her PhD from <a style="color:orange">Cornell University</a> in 2019.
-</h5>
-<br>
-<h5 class='xkcd'>
-She is also a wine professional with credentials including <a style="color:orange">Diploma in Wine</a> with Merit by Wine and Spirits Education Trust (WSET), <a style="color:orange">Certified Sommelier</a> by The Court of Master Sommelier, <a style="color:orange">Certified Specialist of Wine</a> by The Society of Wine Educators, and <a style="color:orange">Certified Specialist of Spirits</a> by The Society of Wine Educators. She is the author of the book <a style="color:orange">Neural Networks and Nebbiolo: Artificial Intelligence for Wine</a>, with its online platform <a href="https://ai-somm.github.io">AI FOR WINE</a> (under active development), set to be released late 2021. She is currently working towards Master of Wine by the Institute of Master of Wine.
+Linguistics (<em>ACL</em>), Empirical Methods in Natural Language Processing (<em>EMNLP</em>), European
+Conference on Computer Vision (<em>ECCV</em>), Computer Vision and Pattern Recognition (<em>CVPR</em>), <em>InterSpeech</em>, and Annals of Applied Statistics (<em>AoAS</em>). Her research works have been featured in <em>spotlight talks</em>, and nominated for <em>Best Paper Award</em>. Shengli Hu received her PhD from <em>Cornell University</em> in 2019.
+</p>
+  </details>
+</article>
 
-</h5>
-</div>
-
-
-    <h4 class='xkcd' style="color:orange" name="contents">Contents</h4>
-<embed src="/book/contents.pdf" width="500" height="375" 
- type="application/pdf">
-
-
-
-    <h4 class='xkcd' style="color:orange" name="preview">Preview of Chapters</h4>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 1</b> discusses in-depth about what wine professionals and enthusiasts love (and hate): <a style="color:orange">blind tasting</a>. It has been an essential part of training for wine professionals. However, it does appears that everyone has his or her own unique marker or method, on top of the generally accepted so-called ``deductive tasting``. I detail some of the many schools of thought about how to conduct deductive tasting, highlighting their major flaws and inconsistencies, while illustrating how this exact problem corresponds to some of the most classic machine learning methods, which in turn could be used to prevent pitfalls and identify the optimal strategy of deduction.
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 2</b> gets into the weeds of the vast body of <b style="color:orange">wine knowledge</b> touching on various distinct yet intertwined subjects such as geology, geography, chemistry, viticulture, viniculture, economics, etc. A solid grasp of a large body of wine knowledge is fundamental to being a qualified wine professional, just as how knowledge graphs are fundamental to various AI models and their generalizability and flexibility. We recount the important roles knowledge graphs have been playing in modern AI ecosystems, and illustrate with examples how knowledge graphs could be integrated to build question-answering systems like chatbox applications tailored to the wine industry.
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 3</b> broaches the classic topic of <b style="color:orange">wine pairing</b>, whether it be with food, or music and art. Given the textual description of a dish and the identify of a bottle of wine, how could AI methods be used to help determine their compatibility? Given a random food image, how would AI models recommend a wine to pair with, with rationales? Furthermore, given a bottle wine, how could we generate a recipe for a dish that goes well with it, with personal preference customization? We will break down each of the scenarios, and explain AI solutions module by module.
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 4</b> explores the colorful landscape of <b style="color:orange">wine maps</b>, by comparing various wine map collections and cartography projects. Map-making, or cartography, has long been a labor intensive and time-consuming process that requires extensive and in-depth knowledge of visual design, geography, perception, aesthetics, etc., on the part of cartographers or designers, despite the powerful modern softwares like Adobe Illustrator and ArcGIS that have partially eased the process. When it comes artisanal wine maps that are artistically stylized, however, manual hand-drawing appears inevitable. Could AI help automatically generate artistic maps with style and precision in no time? The answer is yes, yet not without challenges.
-
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 5</b> describes the phenomena of <b style="color:orange">flying winemakers</b>, and globe-trotting wine professionals and enthusiasts, and introduces the wine equivalents of the fun game <a href="https://www.geoguessr.com">GeoGuesser</a>: VineyardGuesser --- given an image of a vineyard, guess where it is located in the world, and CellarGuesser --- given an image of a cellar, guess which winery it is! Can you achieve more correct guesses than our AI Guesser? You might be surprised. We will discuss the ins and outs of image geolocalization and how it applies to vineyards and cellars.
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 6</b> details the fascinating world of <b style="color:orange">grape varieties</b>. Which grape varieties in the world are similar in terms of fruit profile, or structure, or growing patterns? What are the varieties that share something in common with both Riesling and Viognier? To answer such questions and many more, with the help of some of the widely used methods in AI, we produce a comprehensive map of the world's thousands vitis vinifera, from which links and associations among grape varieties could be easily identified. Could AI help with grape variety identification in the vineyard with a single photo of the grape vine on the ground? The answers are indeed positive, with the help of fine-grained visual classification applications in computer vision.
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 7</b> maps out the kaleidoscopic space of (craft) <b style="color:orange">cocktails</b> as a semantic network. What makes a cocktail creative? There is a popular misconception that a great idea strikes from out of the blue, much like the apple that supposedly fell on Newton’s head. In fact, almost every idea, no matter how groundbreaking or innovative, depends closely on those that came before. We analyze the creativity of craft cocktails through the lens of semantic networks and network theory, and provide creative tools and insights for aspiring mixologists. Furthermore, with the help of recent advancement in text generation technologies, we demonstrate how to automatically generate creative cocktail recipes, given minimal inputs.
-
-
-
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 8</b> examines some of the world's best curated <b style="color:orange">wine lists</b> and explores what makes a great wine list in a data-driven manner. We introduce AI methods particularly adapted to parse a wine list, provide a comprehensive evaluation of any given wine list, and ultimately, generate a wine list given certain constraints such as budget, restaurant theme, perceived creativity, target consumer segments, etc., envisioning the future of AI assistants to wine directors at Michelin-starred restaurants and rustic bistros alike.
-
-
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 9</b> seeks to tease out the <b style="color:orange">causal effects of Terrior vs. Vignerons</b> on wine quality, as opposed to spurious correlation, by introducing the most classic methods of causal inference in Econometrics and Statistical Learning, as well as their modern renditions in AI research.
-
-
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 10</b> touches on the good old problem of trust-building among supply chain partners in the wine industry. Unsurprisingly, this is by no means a problem unique to the wine industry, therefore we review research efforts and practical insights over the past decade or so on the topics of <b style="color:orange">automatic deception detection</b>, and <b style="color:orange">information concealment detection in text and speech</b> with practical demos as potential solutions to such issues in the wine industry.
-
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 11</b> elaborates on the worldwide <b style="color:orange">wine auction</b> scene. What are the optimal strategies for the auctioneer and the bidders, respectively? What are some pitfalls corresponding to different mechanism designs from the perspective of wine bidders? How could we induce truth-telling and perhaps greater market efficiency with mechanism design of auctions? In this chapter, we delve deep into the classic game theory and mechanism design that prove wildly relevant in the modern world, and how deep learning has changed the landscape for the better during the past decade. 
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 12</b> summarizes the entire life cycle of wine from vine to glass, with various interactive visualizations of viticulture and viniculture processes and strategies. More importantly, I detail existing and potential applications of AI techniques to every step of the production production and distribution processes by conducting a comprehensive review of the landscape of <b style="color:orange">AI for Agriculture</b> or <b style="color:orange">Viticulture</b>, <b style="color:orange">AI for Disaster and Crisis Response</b>, <b style="color:orange">AI for Logistics</b>, and <b style="color:orange">AI for Marketing</b>.
-</h5>
-
-<h5 class='xkcd'>
-<b style="color:orange">Chapter 13</b> details the ever-increasing popularity of wine as an alternative asset of <b style="color:orange">investment</b>, which is no longer exclusive to the most wealthy bunch. How does wine compare to traditional assets in terms of volatility, return on investment, etc., regardless of how wine funds keep painting you rosy pictures? What are the optimal portfolio management strategies when it comes to wine investment? What are some behavioral pitfalls to avoid when investing alternative assets like wine? And how and which AI techniques could best assist you in making the best-informed investment decisions?
-</h5>
-
-
-
-</div>
+  </main>
+  
+</body>
+</html>

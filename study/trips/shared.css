@@ -1,0 +1,34 @@
+body .shelf{position:relative;display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:12px 24px;border:0;border-bottom:1px solid #cec9ba;padding:14px 0;font:14px/1.5 "Helvetica Neue",Arial,sans-serif;color:#842738}
+body .shelf a{color:#842738;text-decoration:none}
+body .shelf>a:first-child{margin-right:auto}
+body .shelf a:hover,body .trip-menu summary:hover{text-decoration:underline;text-underline-offset:4px}
+body .trip-menu{position:static;padding:0;border:0;margin:0;background:none;color:#842738}
+body .trip-menu summary{margin:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+body .trip-menu>div{position:absolute;z-index:30;top:100%;right:0;display:grid;grid-template-columns:1fr 1fr;gap:0 20px;background:#fbf9f2;padding:14px 20px;width:min(98%,650px);border:1px solid #cec9ba;box-shadow:0 14px 27px #33242918;max-height:70vh;overflow:auto}
+body .trip-menu a{padding:8px 0;display:block;border-bottom:1px solid #e6e1d4}
+body .trip-menu a[aria-current]{font-weight:bold;color:#293b32}
+body .trip-menu span{color:#726455;font-size:12px;margin-right:8px}
+@media(max-width:680px){body .shelf{gap:10px 15px;font-size:13px}body .shelf>a:first-child{width:auto}body .shelf>a.across{display:none}body .trip-menu>div{grid-template-columns:1fr;width:100%}}
+@media print{body .shelf{display:none}}
+
+.visit .in-place{margin:1.2em 0 1.6em;border-left:2px solid var(--w,#734634);padding:0 0 0 1.15em}
+.visit .in-place p{font-size:.96em;margin:.4em 0}
+.source-trail{font:13px/1.5 var(--sans,sans-serif);color:var(--w,#734634)}
+.estates .links span{display:inline-flex;gap:6px;align-items:baseline;max-width:100%}
+.estates .links span a:last-child{padding:4px 5px;text-decoration:none}
+
+/* Regional editions share one physical notebook and camera roll. */
+.region-route{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px 24px;padding:15px 0;border-bottom:1px solid var(--rule);font:14px/1.5 var(--sans);color:var(--dim)}
+.region-route>div{display:flex;flex-wrap:wrap;gap:6px 20px}
+.region-route a{text-decoration:none}
+.region-route a:hover{text-decoration:underline;text-underline-offset:4px}
+.region-route .region-origin{margin-right:auto;color:var(--ink);font-weight:550}
+.region-route strong{color:var(--ink);box-shadow:0 2px var(--wine)}
+body.regional .hero h1{font-size:clamp(43px,6.5vw,94px);overflow-wrap:anywhere}
+body.regional .hero h1 i{display:inline}
+body.regional .one-day{grid-template-columns:1fr;padding:26px 0}
+body.regional .one-day+.day{margin-top:8px}
+body.regional .one-day h3{font-size:27px}
+body.regional .one-day+aside+.day{margin-top:30px}
+@media(max-width:780px){.region-route{font-size:13px}.region-route>div{gap:8px 15px}body.regional .hero h1{font-size:clamp(36px,10.8vw,64px)}body.regional .hero{padding-top:32px}body.regional nav{gap:9px 16px}}
+
