@@ -16,7 +16,7 @@ const pic=(id,lazy=true)=>'<img '+(lazy?'loading="lazy" ':'')+'src="https://shen
 const route=r=>'#meal/'+r.id
 const backto=()=>({journal:'Journal',index:'All visits',review:'Review',hidden:'Set aside'})[previous]
 const isStory=k=>k.startsWith('ig')
-const features=['calandre514','uvd0','piazza341','ryuta0','bocuse198','sig336']
+const features=['calandre514','uvd0','piazza341','gp56-15','bocuse198','sig336']
 function feature(dir=0){
  const opts=features.map(k=>visits.find(r=>r.photos.includes(k))).filter(Boolean)
  if(!opts.length){$('.feature').innerHTML='';return}
@@ -44,7 +44,7 @@ function collection(){
  const show=()=>{
   for(const id of ['q','country','year','sort',...(stories?['kind']:[])])filter[id]=$('#'+id).value
   const terms=norm(filter.q).trim().split(/\s+/)
-  results=pool.filter(r=>{const hay=norm([r.name,r.city,r.country,r.date,visitDate(r,true),r.title,r.sub,r.service,r.story,r.note,r.background,r.quote?.[1],r.closing,r.searchNotes,...(r.pages||[]).flat(),...r.photos.map(k=>captions[k])].join(' '));return (!filter.kind||(filter.kind==='Recovered visits'?r.recovered:filter.kind==='New photographs'?r.newPhotos?.length:filter.kind==='With captions'?r.highlights:filter.kind==='With photos'?r.photos.length:filter.kind==='With notebook'?r.pages?.length:r.note))&&(!filter.country||r.country===filter.country)&&r.date.startsWith(filter.year)&&terms.every(t=>hay.includes(t))})
+  results=pool.filter(r=>{const hay=norm([r.name,r.city,r.country,r.date,visitDate(r,true),r.title,r.sub,r.service,r.story,r.note,r.background,r.quote?.[1],r.closing,r.searchNotes,...(r.pages||[]).flat(),...r.photos.map(k=>captions[k])].join(' '));return (!filter.kind||(filter.kind==='Recovered visits'?r.recovered:filter.kind==='New photographs'?r.newPhotos?.length:filter.kind==='With captions'?(r.highlights||r.textCaption):filter.kind==='With photos'?r.photos.length:filter.kind==='With notebook'?r.pages?.length:r.note))&&(!filter.country||r.country===filter.country)&&r.date.startsWith(filter.year)&&terms.every(t=>hay.includes(t))})
   if(filter.sort==='Restaurant A–Z')results.sort((a,b)=>a.name.localeCompare(b.name))
   else if(filter.sort||!stories)results.sort((a,b)=>(filter.sort==='Oldest first'?1:-1)*a.date.localeCompare(b.date))
   const total=results.length
@@ -68,7 +68,7 @@ function notes(){
  }).join('')+'</section>'
 }
 function originalCaption(r){
- if(!r.quote)return ''
+ if(r.textCaption)return '<blockquote>“'+encode(r.textCaption[0])+'”<small>Original caption · '+fmt(r.textCaption[1])+'</small></blockquote>';if(!r.quote)return ''
  const [k,text]=r.quote, block=r.highlights.find(b=>b.items.includes(k))
  return '<blockquote><button data-photo="'+r.photos.indexOf(k)+'"><span>“'+encode(text)+'”</span><small>Original caption · '+fmt(block.posted)+' ↗</small></button></blockquote>'
 }
